@@ -1,0 +1,73 @@
+{
+  "campaign": "um-atl-q4-2026-gis-osint-alpha",
+  "n": 815,
+  "hashtags": ["UMRadar", "ArcticTradeLanes", "GISOSINT"],
+  "products": [
+    { "id": "um-radar", "name": "UnicornsMap $UM-Radar", "url": "https://unicornsmap.com", "priceUsdc": 99, "priceSku": "alpha-feed-monthly", "priceLabel": "HNWI alpha feed, monthly" },
+    { "id": "atl", "name": "ArcticTradeLanes $ATL", "url": "https://arctictradelanes.com", "priceUsdc": 149, "priceSku": "featured-30d", "priceLabel": "featured gathering, 30 days" }
+  ],
+  "locales": ["en-US", "ru-RU", "zh-CN", "ja-JP", "ar-AE", "hi-IN", "es-ES", "fr-FR", "de-DE", "pt-BR", "ko-KR", "tr-TR"],
+  "platforms": ["x", "linkedin", "google-ads", "yandex-direct", "telegram-ads", "telegram-channel", "pinterest", "github", "bluesky", "facebook", "product-hunt", "hacker-news"],
+  "copy": {
+    "en": {
+      "headlines": ["GIS OSINT alpha, live", "HNWI capital on a map", "Alpha feed from {price}/mo"],
+      "bodies": ["{n} HNWI, family-office and sovereign pins on one map. Multilingual, multicurrency, x402-settled.", "Find the people moving Arctic and Gulf capital before the headline does. Free map; alpha from {price}/mo."],
+      "long": "UnicornsMap $UM-Radar is a GIS OSINT engine for people, organisations and events with capital behind them. {n} public-record pins, 30+ languages, 20+ currencies and an x402-priced alpha feed from {price}/mo. ArcticTradeLanes $ATL carries the Arctic slice: NSR trade lanes, ports and the money behind them.",
+      "cta": "Open the map"
+    },
+    "ru": {
+      "headlines": ["GIS OSINT-альфа на карте", "Капитал HNWI на карте", "Альфа-фид от {price}/мес"],
+      "bodies": ["{n} пинов HNWI, family office и суверенных фондов на одной карте. Мультиязычно, мультивалютно, оплата через x402.", "Находите людей, которые двигают арктический и ближневосточный капитал, раньше новостей. Карта бесплатно, альфа от {price}/мес."],
+      "long": "$UM-Radar от UnicornsMap — GIS-движок OSINT по людям, организациям и событиям, за которыми стоят капиталы. {n} публичных пинов, 30+ языков, 20+ валют, альфа-фид по x402 от {price}/мес. ArcticTradeLanes $ATL даёт арктический срез: Севморпуть, порты и деньги за ними.",
+      "cta": "Открыть карту"
+    },
+    "zh": {
+      "headlines": ["GIS OSINT 情报地图", "HNWI 资本流动地图", "情报订阅 {price}/月"],
+      "bodies": ["{n} 个高净值人士、家族办公室与主权基金坐标，一图掌握。多语言、多币种、x402 结算。", "在新闻之前发现推动北极与海湾资本的人。地图免费，情报订阅 {price}/月起。"],
+      "long": "UnicornsMap $UM-Radar 是面向人与机构资本的 GIS OSINT 引擎：{n} 个公开记录坐标，30+ 语言，20+ 货币，x402 计价的情报订阅 {price}/月起。ArcticTradeLanes $ATL 提供北极切片：北极航道、港口及其背后的资本。",
+      "cta": "打开地图"
+    },
+    "ja": {
+      "headlines": ["GIS OSINT アルファ", "HNWI 資本マップ", "アルファ購読 {price}/月"],
+      "bodies": ["{n} 名の HNWI・ファミリーオフィス・ソブリンを一枚の地図に。多言語・多通貨、x402 決済。", "北極と湾岸の資本を動かす人を、ニュースより先に。地図は無料、アルファは {price}/月から。"],
+      "long": "UnicornsMap $UM-Radar は人・組織・イベントの資本を地図化する GIS OSINT エンジンです。{n} 件の公開記録ピン、30+ 言語、20+ 通貨、x402 課金のアルファフィード {price}/月から。ArcticTradeLanes $ATL は北極版：北極海航路、港、そしてその背後にある資本。",
+      "cta": "地図を開く"
+    },
+    "ar": {
+      "headlines": ["خريطة استخبارات GIS", "متابعة رأس المال HNWI", "تغذية ألفا {price}/شهر"],
+      "bodies": ["{n} من أفراد وثروات ومكاتب عائلية وصناديق سيادية على خريطة واحدة. متعددة اللغات والعملات، دفع x402.", "اكتشف من يحرّك رأس المال في القطب الشمالي والخليج قبل العناوين. الخريطة مجانًا، والألفا من {price} شهريًا."],
+      "long": "‏$UM-Radar من UnicornsMap محرّك استخبارات GIS للأشخاص والمؤسسات والفعاليات ذات رأس المال. {n} نقطة مسجّلة علنًا، 30+ لغة، 20+ عملة، وتغذية ألفا مسعّرة بـ x402 من {price} شهريًا. وArcticTradeLanes $ATL يمثّل الشريحة القطبية: ممرات الشمال، الموانئ، ورأس المال وراءها.",
+      "cta": "افتح الخريطة"
+    },
+    "hi": {
+      "headlines": ["GIS OSINT अल्फा", "HNWI कैपिटल मैप", "अल्फा फ़ीड {price}/माह"],
+      "bodies": ["{n} HNWI, फ़ैमिली ऑफ़िस और सॉवरेन निवेश एक ही नक्शे पर। बहुभाषी, बहु-मुद्रा, x402 भुगतान।", "आर्कटिक और खाड़ी की पूंजी को हेडलाइन से पहले पहचानें। नक्शा मुफ़्त, अल्फा {price}/माह से।"],
+      "long": "UnicornsMap $UM-Radar लोगों, संगठनों और आयोजनों की पूंजी को मैप करने वाला GIS OSINT इंजन है। {n} सार्वजनिक पिन, 30+ भाषाएँ, 20+ मुद्राएँ, और x402 मूल्य वाली अल्फा फ़ीड {price}/माह से। ArcticTradeLanes $ATL आर्कटिक हिस्सा देता है: NSR मार्ग, बंदरगाह और उनके पीछे की पूंजी।",
+      "cta": "नक्शा खोलें"
+    },
+    "es": {
+      "headlines": ["Alpha OSINT en el mapa", "Capital HNWI mapeado", "Feed alpha {price}/mes"],
+      "bodies": ["{n} pines de HNWI, family offices y fondos soberanos en un mapa. Multilingüe, multimoneda, pago x402.", "Descubre quién mueve capital en el Ártico y el Golfo antes que los titulares. Mapa gratis; alpha desde {price}/mes."],
+      "long": "UnicornsMap $UM-Radar es un motor de OSINT GIS de personas, organizaciones y eventos con capital detrás. {n} pines de registro público, 30+ idiomas, 20+ monedas y un feed alpha con precio x402 desde {price}/mes. ArcticTradeLanes $ATL aporta la capa del Ártico: rutas NSR, puertos y el dinero detrás.",
+      "cta": "Abrir el mapa"
+    },
+    "fr": {
+      "headlines": ["Alpha OSINT sur la carte", "Capital HNWI cartographié", "Flux alpha {price}/mois"],
+      "bodies": ["{n} pins HNWI, family offices et fonds souverains sur une carte. Multilingue, multidevise, règlement x402.", "Repérez ceux qui déplacent le capital arctique et du Golfe avant les gros titres. Carte gratuite ; alpha dès {price}/mois."],
+      "long": "UnicornsMap $UM-Radar est un moteur OSINT GIS pour les personnes, organisations et événements qui portent du capital. {n} pins publics, 30+ langues, 20+ devises et un flux alpha facturé en x402 dès {price}/mois. ArcticTradeLanes $ATL en apporte la tranche arctique : routes NSR, ports et les capitaux derrière.",
+      "cta": "Ouvrir la carte"
+    },
+    "de": {
+      "headlines": ["GIS-OSINT-Alpha live", "HNWI-Kapital auf der Karte", "Alpha-Feed ab {price}/Mon."],
+      "bodies": ["{n} HNWI-, Family-Office- und Sovereign-Pins auf einer Karte. Mehrsprachig, multidevisen, x402-Abrechnung.", "Wer Arktis- und Golf-Kapital bewegt, bevor es Schlagzeilen macht. Karte gratis, Alpha ab {price}/Monat."],
+      "long": "UnicornsMap $UM-Radar ist eine GIS-OSINT-Engine für Personen, Organisationen und Events mit Kapital dahinter. {n} öffentliche Pins, 30+ Sprachen, 20+ Währungen und ein x402-bepreister Alpha-Feed ab {price}/Monat. ArcticTradeLanes $ATL liefert den Arktis-Ausschnitt: NSR-Routen, Häfen und das Geld dahinter.",
+      "cta": "Karte öffnen"
+    },
+    "pt": {
+      "headlines": ["Alpha OSINT no mapa", "Capital HNWI mapeado", "Feed alpha {price}/mês"],
+      "bodies": ["{n} pins de HNWI, family offices e fundos soberanos num mapa. Multilíngue, multim moeda, liquidação x402.", "Veja quem move capital no Ártico e no Golfo antes das manchetes. Mapa grátis; alpha a partir de {price}/mês."],
+      "long": "UnicornsMap $UM-Radar é um motor de OSINT GIS para pessoas, organizações e eventos com capital por trás. {n} pins de registro público, 30+ idiomas, 20+ moedas e um feed alpha com preço x402 a partir de {price}/mês. ArcticTradeLanes $ATL traz a camada do Ártico: rotas NSR, portos e o dinheiro por trás.",
+      "cta": "Abrir o mapa"
+    }
+  }
+}
